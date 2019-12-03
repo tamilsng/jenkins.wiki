@@ -66,9 +66,11 @@ fi
 JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.232.b09-2.el8_1.x86_64/bin/javac
 
 M2_HOME=/opt/maven/
+
 M2=$M2_HOME/bin
 
 PATH=$PATH:$JAVA_HOME:$HOME/bin:$M2_HOME:$M2
+
 export PATH
 
 
