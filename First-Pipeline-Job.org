@@ -2,7 +2,7 @@ https://www.youtube.com/watch?v=yXeDNEKuu7E&list=PLS1QulWo1RIbY8xXPqz6ad_sNHkIP3
  
 https://jenkins.io/doc/book/pipeline/
  
-Install Pipeline Plugin
+*Install Pipeline Plugin*
  
 Create new item - Select pipeline
  
